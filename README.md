@@ -1,7 +1,8 @@
 # Hi, I'm Muzammil
 
-Full-stack engineer in Lahore, Pakistan. I ship across web, mobile (React Native / Expo), desktop (Electron) and AI-assisted workflows.
-BS Computer Science at UMT Lahore (CGPA 3.50). Open to work alongside my studies, remote, or on-site in Lahore.
+Full-stack engineer based in Lahore. I build web, mobile and desktop applications, and I work across the frontend, backend and deployment.
+
+Open to internships, part-time and junior roles, remote or on-site in Lahore.
 
 [Portfolio](https://www.m-muzammil.dev) · [LinkedIn](https://www.linkedin.com/in/muhammad-muzammil-8771a4309) · m.muzammil47@protonmail.com
 
@@ -27,4 +28,3 @@ BS Computer Science at UMT Lahore (CGPA 3.50). Open to work alongside my studies
 ## Now
 
 - Building and shipping projects in the open.
-- Looking for internship, part-time or junior roles alongside my studies.
