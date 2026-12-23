@@ -10,9 +10,10 @@ Open to internships, part-time and junior roles, remote or on-site in Lahore.
 
 | Project | What it is | Stack |
 |---|---|---|
+| **[Zevora](https://zevorastores.com)** | Online jewellery store in Pakistan, client work, built solo: cash-on-delivery checkout, city-based delivery fees, order tracking and emails, admin panel with stock and bundles, automated tests | Next.js, React, TypeScript, Redis |
 | **[Byters](https://byters.site)** | Live team project with friends, still improving: restaurant review platform, Next.js site and Expo app on one REST API, with leaderboard, badges and AI review summaries. I worked mainly on the mobile app and the website | Next.js, React Native, MongoDB |
-| **[Marginalia](https://github.com/muzammil-shayk/Marginalia)** | Co-developed desktop app to read and annotate PDF, EPUB, DOCX and TXT. Auto-update CI, released through v2.6.0 | Electron, React, TypeScript |
-| **[AirBeam](https://github.com/muzammil-shayk/AirBeam)** | No-login file sharing with keys and QR codes, 5-minute expiry | React, Express, MongoDB GridFS |
+| **[Marginalia](https://github.com/muzammil-shayk/Marginalia)** | Co-developed desktop app to read and annotate PDF, EPUB, DOCX and TXT. Auto-updates on Windows, released through v3.0.2 | Electron, React, TypeScript |
+| **[AirBeam](https://github.com/muzammil-shayk/AirBeam)** | Send files, a folder or text without an account: end-to-end encrypted in the browser (AES-256-GCM), shared by key, link or QR code, expires after 5 minutes | React, Express, MongoDB GridFS |
 | **[AirQR](https://github.com/muzammil-shayk/AirQR)** | QR code generator with a free public API | Next.js, TypeScript |
 | **[Handwritten](https://i-penned-it.vercel.app)** | My own project: turns typed text into real handwriting on an A4 page | JavaScript, Vercel |
 | **SlingKick** | Football slingshot game, M-Labs Rookie Game Jam 2024 | Unity, C# |
